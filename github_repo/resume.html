@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kay Howse | Resume</title>
-  <meta name="description" content="Resume for Kay Howse, psychology undergraduate, crisis intervention counselor, and behavioral health operations professional." />
+  <title>Kayshala Howse | Resume</title>
+  <meta name="description" content="Resume for Kayshala Howse, psychology and security management professional." />
   <style>
     :root {
       --bg: #f7efe7;
@@ -223,6 +223,36 @@
       font-size: 0.92rem;
     }
 
+    .doc-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .doc-card {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--card-soft);
+      padding: 14px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .doc-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      display: block;
+      background: #fff;
+    }
+
+    .doc-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
     .footer-note {
       text-align: center;
       color: var(--muted);
@@ -233,7 +263,8 @@
     @media (max-width: 900px) {
       .hero-grid,
       .grid-2,
-      .grid-3 {
+      .grid-3,
+      .doc-grid {
         grid-template-columns: 1fr;
       }
 
@@ -267,26 +298,36 @@
   <main class="page">
     <header class="topbar">
       <div class="brand">
-        <h1>Kay Howse</h1>
-        <p>Senior B.S. Psychology Undergraduate | Crisis Intervention | Leadership | Operations | Data Analytics</p>
+        <h1>Kayshala Howse</h1>
+        <p>Crisis Intervention Counselor | Behavioral Support | Records Management | Data Analysis</p>
       </div>
       <div class="chip-row">
         <a class="button" href="https://github.com/kayhowsetexas-a11y/psychdata" target="_blank" rel="noopener">Project Repository</a>
-        <a class="button secondary" href="https://kayhowsetexas-a11y.github.io/psychdata/" target="_blank" rel="noopener">Portfolio Site</a>
+        <a class="button secondary" href="showcase/" target="_blank" rel="noopener">Portfolio Site</a>
+        <a class="chip" href="#experience">Experience</a>
       </div>
     </header>
 
     <section class="hero">
       <div class="hero-grid">
         <div class="summary">
-          <h2>Target Role: Crisis Intervention, Supervisor, Leadership, Operations, Data Analytics</h2>
-          <p>Provided crisis intervention, emotional support, and active listening to individuals experiencing emotional distress, suicidal ideation, anxiety, depression, grief, and other mental health concerns. Experienced in risk assessment, de-escalation, documentation, care coordination, and process improvement.</p>
+          <h2>Target Role: Crisis Intervention, Risk, Compliance, Records Management, and Behavioral Health Operations</h2>
+          <p>Psychology and business graduate with experience across crisis intervention, behavioral health, health information management, academic records, financial account resolution, and compliance operations.</p>
+          <p>Trusted with confidential records under HIPAA and FERPA, selected by leadership to train and coach new staff, and known for accurate documentation, sound judgment in high-stakes situations, and calm, clear written communication. Experienced in risk assessment, de-escalation, safety planning, legal research, fraud detection support, and secure handling of sensitive information.</p>
           <p class="muted">Reference available upon request.</p>
         </div>
         <aside class="meta-card">
           <div>
+            <strong>Location</strong>
+            <div>Houston, Texas</div>
+          </div>
+          <div>
             <strong>Email</strong>
             <div><a href="mailto:kayhowsetexas@gmail.com">kayhowsetexas@gmail.com</a></div>
+          </div>
+          <div>
+            <strong>Phone</strong>
+            <div><a href="tel:+18323899817">832-389-9817</a></div>
           </div>
           <div>
             <strong>LinkedIn</strong>
@@ -306,73 +347,116 @@
           <h3>Education</h3>
           <div class="timeline-item">
             <div class="timeline-top">
-              <strong>Bachelor of Science - Psychology</strong>
-              <span>Projected Graduation: December 2026</span>
+              <strong>Bachelor of Science - Psychology &amp; Business</strong>
+              <span>Completed December 2026</span>
             </div>
             <div>University of Houston - Downtown</div>
           </div>
+          <div class="timeline-item" style="margin-top: 12px;">
+            <div class="timeline-top">
+              <strong>Master of Security Management - Enterprise Concentration</strong>
+              <span>In Progress | Expected December 2027</span>
+            </div>
+            <div>University of Houston - Downtown</div>
+          </div>
+          <div class="muted" style="margin-top: 12px;">
+            <strong>Honor societies:</strong> Psi Chi (International Honor Society in Psychology); National Society of Leadership and Success
+          </div>
           <div class="tag-row">
-            <span class="tag">Abnormal Psychology</span>
-            <span class="tag">Developmental Psychology</span>
-            <span class="tag">Advanced Research Methods &amp; Statistics</span>
-            <span class="tag">Mental Health &amp; Human Behavior</span>
-            <span class="tag">Sociology of Community Systems</span>
-            <span class="tag">Leadership</span>
+            <span class="tag">Psychology</span>
+            <span class="tag">Business</span>
+            <span class="tag">Research Methods</span>
+            <span class="tag">Statistics</span>
+            <span class="tag">Behavioral Health</span>
+            <span class="tag">Operations</span>
           </div>
         </article>
 
         <article class="section-card">
-          <h3>Focused Coursework &amp; Skills</h3>
+          <h3>Core Skills</h3>
           <ul class="list">
-            <li>Coaching and mentoring</li>
-            <li>Communication</li>
-            <li>Process standardisation</li>
-            <li>Quality improvement</li>
-            <li>Team development</li>
-            <li>Data Entry &amp; Analytics: Spreadsheet, GitHub, SQL, Tableau, Data Visualisation</li>
+            <li>Crisis Intervention, Suicide Risk Assessment, and Safety Planning</li>
+            <li>HIPAA, FERPA, Medical and Academic Records Management</li>
+            <li>Quality Assurance, Data Integrity, and Process Improvement</li>
+            <li>Legal Research, Document Review, and Fraud Detection Support</li>
+            <li>Microsoft Office, Excel, Google Workspace, EHR, and SIS</li>
+            <li>Salesforce, Zendesk, Monday.com, and Generative AI Tools</li>
           </ul>
         </article>
       </div>
 
-      <section class="section-card">
+      <section class="section-card" id="experience">
         <h3>Experience</h3>
         <div class="timeline">
           <div class="timeline-item">
             <div class="timeline-top">
-              <strong>Safety, Crisis Response &amp; Behavioral Management</strong>
-              <span>2020 - Present</span>
+              <strong>Crisis Intervention Counselor / Behavioral Support</strong>
+              <span>Remote</span>
             </div>
-            <div class="muted">Remote &amp; Client-Facing Environments</div>
+            <div class="muted">The Samaritans on Cape Cod and the Islands</div>
             <ul class="list">
-              <li>Provided empathetic, solution-focused support to individuals navigating sensitive, high-stress life situations.</li>
-              <li>Maintained professionalism, emotional awareness, and confidentiality in high-trust interactions.</li>
-              <li>Helped clients understand complex information using clear, accessible, non-judgmental language.</li>
-              <li>Supported scheduling, follow-up, and documentation workflows in structured environments.</li>
-              <li>Demonstrated calm, grounded presence in emotionally charged conversations.</li>
+              <li>Provide crisis intervention and active listening to 20-25 contacts per shift through the 988 Lifeline network, supporting individuals experiencing suicidal ideation, anxiety, depression, grief, and other behavioral health crises.</li>
+              <li>Conduct suicide risk screenings and comprehensive risk assessments, lead de-escalation, build collaborative safety plans, and activate emergency response when required.</li>
+              <li>Documented crisis interactions through detailed contact summaries while maintaining confidentiality and compliance with HIPAA standards.</li>
+              <li>Connected individuals with community resources, emergency services, and mental health providers based on assessed needs.</li>
+              <li>Collaborated with multidisciplinary team members to ensure continuity of care and consistent crisis response practices.</li>
+              <li>Selected by leadership to train, coach, and support new crisis intervention associates during onboarding, reinforcing protocols, documentation standards, and best practices.</li>
             </ul>
           </div>
 
           <div class="timeline-item">
             <div class="timeline-top">
-              <strong>Client Support &amp; Care Coordination Experience</strong>
-              <span>Additional Experience</span>
+              <strong>Medical Records / Health Information Specialist</strong>
+              <span>Healthcare Operations</span>
             </div>
             <ul class="list">
-              <li>Focused on building trust, maintaining communication, and coordinating services for clients in need of support.</li>
-              <li>Used clear follow-up and organized workflow management to support service continuity.</li>
+              <li>Maintained accurate, complete, and confidential patient medical records in compliance with HIPAA regulations and organizational policies.</li>
+              <li>Reviewed, verified, and updated patient information to ensure accuracy and completeness of electronic health records.</li>
+              <li>Processed 29 medical records requests per day from patients, providers, insurers, and authorized third parties while verifying proper authorization and release-of-information requirements.</li>
+              <li>Scanned, indexed, and electronically filed medical documentation into the EHR system promptly.</li>
+              <li>Performed quality assurance reviews to identify and correct documentation errors, missing information, and duplicate records.</li>
+              <li>Coordinated with physicians, nurses, billing departments, and other healthcare professionals to resolve documentation discrepancies.</li>
             </ul>
           </div>
 
           <div class="timeline-item">
             <div class="timeline-top">
-              <strong>Crisis Intervention Counselor &amp; Certificates</strong>
-              <span>2026 – Present</span>
+              <strong>Receptionist / Financial Data Entry</strong>
+              <span>The Bahamas Treasury</span>
             </div>
             <ul class="list">
-              <li>Provided crisis intervention and emotional support to individuals in distress.</li>
-              <li>Conducted risk assessments, de-escalation, and completed contact summary reports.</li>
-              <li>Assessed risk factors and developed effective safety plans for individuals experiencing a crisis.</li>
-              <li>Trained, coached, and supported new hires.</li>
+              <li>Served as the first point of contact, greeting visitors, answering incoming calls, directing inquiries, and providing professional administrative support in a government office environment.</li>
+              <li>Handled confidential and sensitive financial data with a high degree of accuracy, discretion, and integrity.</li>
+              <li>Performed detailed data entry of private financial information, updating records carefully and ensuring all entries were complete, accurate, and properly filed.</li>
+              <li>Maintained documentation, organized records, and supported daily administrative operations to help the office run smoothly.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-top">
+              <strong>Transcript Coordinator</strong>
+              <span>Alaska</span>
+            </div>
+            <ul class="list">
+              <li>Performed detailed quality reviews of official high school and college transcripts, validating document completeness, academic data accuracy, and policy compliance.</li>
+              <li>Maintained student academic data in a Student Information System, supporting records management, reporting, and downstream decision-making.</li>
+              <li>Administered 24 transfer-credit evaluations per day by interpreting academic policies, validating course information, and accurately applying credit equivalencies.</li>
+              <li>Protected confidential records through consistent compliance with FERPA and institutional privacy standards.</li>
+              <li>Investigated and resolved data discrepancies by coordinating with admissions, faculty, and registrar stakeholders.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-top">
+              <strong>Resolutions Officer</strong>
+              <span>Federal Credit Union</span>
+            </div>
+            <ul class="list">
+              <li>Managed and resolved a portfolio of 28 delinquent loans, overdrawn accounts, and complex member account issues under strict confidentiality and regulatory compliance.</li>
+              <li>Reviewed account histories, payment records, and financial data to identify discrepancies and determine appropriate resolution strategies.</li>
+              <li>Negotiated payment arrangements and repayment solutions with members experiencing financial hardship or delinquency.</li>
+              <li>Prepared documentation for legal proceedings and coordinated with internal and external stakeholders to resolve complex account issues.</li>
+              <li>Applied organizational, investigative, analytical, and problem-solving skills to manage a high-volume portfolio of sensitive financial accounts.</li>
             </ul>
           </div>
         </div>
@@ -393,48 +477,47 @@
             <li>Child CPR/AED</li>
             <li>Infant CPR/AED</li>
             <li>Prevention and Intervention of Aggressive Behavior (8 CEU Hours)</li>
+            <li>Trauma and Trauma-Informed Care</li>
+            <li>Contract Law Principles and Negotiable Instruments</li>
+            <li>Agency, Employment, and Labor Law</li>
+            <li>Government Regulation</li>
+            <li>Business Organisations and Ethics</li>
+            <li>Forensic Accounting: Detect, Investigate &amp; Prevent Fraud</li>
+            <li>Investment Risk Management</li>
           </ul>
         </section>
 
         <section class="section-card">
-          <h3>Data Analysis</h3>
-          <div class="timeline-item">
-            <strong>Data Analysis Certification - Coursera</strong>
-            <p class="muted" style="margin: 8px 0 0;">Analytical training that supports reporting, process improvement, and evidence-based decision making.</p>
-          </div>
-          <div class="tag-row" style="margin-top: 14px;">
-            <span class="tag">GitHub</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Tableau</span>
-            <span class="tag">Data Visualization</span>
-            <span class="tag">Spreadsheet Analysis</span>
-          </div>
+          <h3>Data &amp; Research Skills</h3>
+          <ul class="list">
+            <li>Advanced Data Analytics</li>
+            <li>Data Validation &amp; Data Integrity</li>
+            <li>Data Cleaning &amp; Quality Assurance</li>
+            <li>Statistical Analysis</li>
+            <li>Regression Analysis</li>
+            <li>Data Interpretation &amp; Insight Generation</li>
+            <li>SQL, Tableau, Microsoft Excel, Google Workspace</li>
+            <li>Research, Reporting, and Spreadsheet Analysis</li>
+            <li>Cybersecurity Fundamentals</li>
+            <li>AI-Assisted Legal Research and Document Management</li>
+          </ul>
         </section>
       </div>
 
       <section class="section-card">
-        <h3>Child Welfare, Foster Care &amp; Family Services Certifications</h3>
+        <h3>Additional Training &amp; Certifications</h3>
         <ul class="list">
-          <li>Mandatory Reporting: Community Response for Youth and Families</li>
-          <li>Medical Consent Training for Caregivers</li>
-          <li>Psychotropic Medication for Children in Texas Foster Care</li>
-          <li>Preventing and Recognizing Sexual Abuse and Victimization of Youth in Foster Care</li>
-          <li>Need for Normalcy: Training for Foster Parents</li>
-          <li>Role in Reunification (4Kids4Families)</li>
-          <li>Runaway Prevention</li>
-          <li>Universal Human Trafficking Prevention – Train the Trainer</li>
-          <li>Trauma and Trauma-Informed Care</li>
+          <li>Google Advanced Data Analytics Professional Certificate</li>
+          <li>Foundations of Data Science</li>
+          <li>The Power of Statistics</li>
+          <li>Introduction to Cyber Attacks and Cyber Attack Countermeasures</li>
+          <li>Human Resources Analytics - University of California, Irvine</li>
+          <li>Human Resource Management Essentials - Johns Hopkins University</li>
         </ul>
-      </section>
-
-      <section class="section-card">
-        <h3>Professional Profile</h3>
-        <p class="muted">Keen focus on crisis support, behavioral health operations, and compassionate leadership. Experienced in maintaining confidentiality, supporting emotionally charged conversations, documenting interactions accurately, and collaborating with supervisors and clinical leadership to ensure quality care and continuity.</p>
-        <p class="muted">Applied motivational interviewing, validation, grounding techniques, problem-solving interventions, and suicide prevention best practices when responding to individuals at high risk or in acute distress. Supported adolescents, adults, and vulnerable populations in crisis while maintaining a calm, supportive presence.</p>
       </section>
     </section>
 
-    <div class="footer-note">© Kay Howse • Resume page for public viewing and printing</div>
+    <div class="footer-note">© Kayshala Howse • Resume page for public viewing and printing</div>
   </main>
 </body>
 </html>
